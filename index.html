@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traffic Light Simulator</title>
+<style>
+  body {
+    background: #838282;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 100vh;
+  }
+
+  .signal {
+    background: #333;
+    width: 110px;
+    height: 260px;
+    border-radius: 15px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: small;
+    padding: 10px;
+  }
+
+  .light {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #111;
+    opacity: 0.3;
+  }
+
+  .red.active { background: red; opacity: 1; box-shadow: 0 0 20px red; }
+  .yellow.active { background: yellow; opacity: 1; box-shadow: 0 0 20px yellow; }
+  .green.active { background: limegreen; opacity: 1; box-shadow: 0 0 20px limegreen; }
+
+  h3 {
+    margin: 6px;
+  }
+</style>
+</head>
+<body>
+
+<div class="signal" id="signal1">
+  <h3>Traffic-light-1</h3>
+  <div class="light red"></div>
+  <div class="light yellow"></div>
+  <div class="light green"></div>
+</div>
+
+<div class="signal" id="signal2">
+  <h3>Traffic-light-2</h3>
+  <div class="light red"></div>
+  <div class="light yellow"></div>
+  <div class="light green"></div>
+</div>
+
+<div class="signal" id="signal3">
+  <h3>Traffic-light-3</h3>
+  <div class="light red"></div>
+  <div class="light yellow"></div>
+  <div class="light green"></div>
+</div>
+
+<div class="signal" id="signal4">
+  <h3>Traffic-light-4</h3>
+  <div class="light red"></div>
+  <div class="light yellow"></div>
+  <div class="light green"></div>
+</div>
+
+<script src="trafficsignal.js"></script>
+
+</body>
+</html>
